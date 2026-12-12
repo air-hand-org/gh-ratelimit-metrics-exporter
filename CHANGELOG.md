@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.24](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/compare/v3.0.23...v3.0.24) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#364](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/issues/364)) ([6d35058](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/commit/6d35058a1ebf3e8a7498a388a8708207f7ce59e8))
+* **deps:** update go module directive to v1.27.5 ([#358](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/issues/358)) ([30870ed](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/commit/30870ed02ec548a2b0a9d62f96916546e006c257))
+
 ## [3.0.23](https://github.com/air-hand-org/gh-ratelimit-metrics-exporter/compare/v3.0.22...v3.0.23) (2026-12-04)
 
 
